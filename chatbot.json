@@ -1,0 +1,21 @@
+{
+    "chatbot" :[
+        {
+            "question":"hi",
+            "answer" : "hello"
+    
+        },
+        {
+            "question": "hello",
+            "answer":"cha;l nikl"
+
+
+        },
+        {
+            "question":"how are you",
+            "answer":"fine"
+        }
+    ]
+
+
+}
